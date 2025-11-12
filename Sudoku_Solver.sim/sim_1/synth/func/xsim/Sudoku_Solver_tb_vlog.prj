@@ -1,0 +1,7 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"Sudoku_Solver_tb_func_synth.v" \
+"../../../../../Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,244 @@
+
+*** Running vivado
+    with args -log sudoku_solver.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sudoku_solver.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Mar 15 09:37:34 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source sudoku_solver.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/utils_1/imports/synth_1/sudoku_solver.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/utils_1/imports/synth_1/sudoku_solver.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top sudoku_solver -part xc7a200tfbg676-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1444
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 831.746 ; gain = 474.250
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'sudoku_solver' [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sources_1/new/Sudoku_Solver.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'sudoku_solver' (0#1) [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sources_1/new/Sudoku_Solver.v:2]
+WARNING: [Synth 8-7137] Register grid_reg in module sudoku_solver has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register found_valid_reg in module sudoku_solver has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sources_1/new/Sudoku_Solver.v:111]
+WARNING: [Synth 8-7137] Register stack_row_reg in module sudoku_solver has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register stack_col_reg in module sudoku_solver has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register stack_num_reg in module sudoku_solver has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register solution_reg in module sudoku_solver has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sources_1/new/Sudoku_Solver.v:144]
+WARNING: [Synth 8-4767] Trying to implement RAM 'grid_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM has too many ports (16). Maximum supported = 16. 
+	2: Unable to determine number of words or word size in RAM. 
+	3: No valid read/write found for RAM. 
+RAM "grid_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'stack_row_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "stack_row_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'stack_col_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "stack_col_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'stack_num_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "stack_num_reg" dissolved into registers
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 977.633 ; gain = 620.137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 977.633 ; gain = 620.137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tfbg676-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 977.633 ; gain = 620.137
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a200tfbg676-2
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'sudoku_solver'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 977.633 ; gain = 620.137
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   33 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 4     
+	   2 Input    4 Bit       Adders := 3     
++---Registers : 
+	              324 Bit    Registers := 1     
+	                8 Bit    Registers := 243   
+	                7 Bit    Registers := 2     
+	                4 Bit    Registers := 81    
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input  324 Bit        Muxes := 3     
+	   7 Input  324 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 2     
+	   7 Input    4 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 5     
+	   3 Input    1 Bit        Muxes := 1     
+	   7 Input    1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:41 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:41 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:42 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    27|
+|3     |LUT1   |    39|
+|4     |LUT2   |   112|
+|5     |LUT3   |   790|
+|6     |LUT4   |   131|
+|7     |LUT5   |   185|
+|8     |LUT6   |  2339|
+|9     |MUXF7  |   564|
+|10    |MUXF8  |   149|
+|11    |FDCE   |    25|
+|12    |FDRE   |  1621|
+|13    |IBUF   |   326|
+|14    |OBUF   |   325|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |  6634|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 11 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:47 . Memory (MB): peak = 1447.156 ; gain = 1089.660
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 1447.156 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 740 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'sudoku_solver' is not ideal for floorplanning, since the cellview 'sudoku_solver' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1527.562 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a833ef7d
+INFO: [Common 17-83] Releasing license: Synthesis
+19 Infos, 12 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:52 . Memory (MB): peak = 1527.562 ; gain = 1176.254
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 1527.562 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.runs/synth_1/sudoku_solver.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file sudoku_solver_utilization_synth.rpt -pb sudoku_solver_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Mar 15 09:38:31 2025...

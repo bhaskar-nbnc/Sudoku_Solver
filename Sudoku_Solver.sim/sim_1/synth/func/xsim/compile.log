@@ -1,0 +1,12 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.sim/sim_1/synth/func/xsim/Sudoku_Solver_tb_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sudoku_solver
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Sudoku_Solver_tb
+WARNING: [VRFC 10-8374] loop variable declaration is not allowed in this mode of Verilog [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v:74]
+WARNING: [VRFC 10-8374] loop variable declaration is not allowed in this mode of Verilog [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v:73]
+ERROR: [VRFC 10-3155] cannot access memory 'puzzle' directly [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v:38]
+ERROR: [VRFC 10-3155] cannot access memory 'solution' directly [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v:39]
+ERROR: [VRFC 10-2939] 'int' is an unknown type [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v:73]
+ERROR: [VRFC 10-2939] 'int' is an unknown type [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v:74]
+ERROR: [VRFC 10-8530] module 'Sudoku_Solver_tb' is ignored due to previous errors [C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.srcs/sim_1/new/Sudoku_Solver_tb.v:23]

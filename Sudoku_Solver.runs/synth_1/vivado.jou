@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Mar 15 09:37:34 2025
+# Process ID         : 16648
+# Current directory  : C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.runs/synth_1
+# Command line       : vivado.exe -log sudoku_solver.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source sudoku_solver.tcl
+# Log file           : C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.runs/synth_1/sudoku_solver.vds
+# Journal file       : C:/Users/Dell/Sudoku_Solver/Sudoku_Solver.runs/synth_1\vivado.jou
+# Running On         : chandu-bhaskar
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1365U
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16512 MB
+# Swap memory        : 2550 MB
+# Total Virtual      : 19062 MB
+# Available Virtual  : 8037 MB
+#-----------------------------------------------------------
+source sudoku_solver.tcl -notrace
